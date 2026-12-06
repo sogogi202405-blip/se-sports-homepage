@@ -1,71 +1,68 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SE스포츠 | 경기장 관람석 전문기업</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,"Malgun Gothic",sans-serif;color:#17243a;background:#fff}
-header{height:85px;display:flex;align-items:center;justify-content:space-between;padding:0 8%;border-bottom:1px solid #eee}
-.logo{font-size:27px;font-weight:800;letter-spacing:1px;color:#173b67}
-.logo span{color:#e34b43}
-nav a{margin-left:28px;text-decoration:none;color:#27364b;font-size:14px}
-.hero{background:linear-gradient(120deg,#102d50,#244d76);color:white;padding:110px 10%;min-height:440px}
-.hero small{letter-spacing:3px;color:#d4e3f4}
-.hero h1{font-size:42px;line-height:1.4;margin:24px 0}
-.hero p{font-size:17px;line-height:1.8;color:#dce7f2}
-.section{padding:75px 10%;text-align:center}
-.section h2{font-size:29px;margin-bottom:15px}
-.section p{color:#687587;line-height:1.8}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:35px}
-.card{padding:32px 22px;background:#f5f7fa;border-radius:8px}
-.card h3{color:#173b67}
-footer{background:#14263c;color:#cbd5e1;padding:35px 10%;font-size:13px;line-height:2}
-@media(max-width:700px){header{padding:0 5%}nav{display:none}.hero{padding:75px 7%}.hero h1{font-size:30px}.cards{grid-template-columns:1fr}.section{padding:55px 7%}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SE스포츠 - 경기장 관람석 제작 및 설치 전문기업. 공식 홈페이지 준비 중입니다.">
+  <title>SE스포츠 | 홈페이지 준비 중입니다</title>
+  <style>
+    :root { --navy:#081b34; --blue:#153b63; --gold:#c9a86a; --white:#fff; }
+    * { box-sizing:border-box; }
+    html,body { margin:0; min-height:100%; font-family:"Pretendard","Noto Sans KR",Arial,sans-serif; color:var(--white); background:var(--navy); }
+    .hero {
+      min-height:100vh; position:relative; display:flex; flex-direction:column;
+      background:
+        linear-gradient(90deg,rgba(3,13,27,.86) 0%,rgba(5,20,39,.66) 48%,rgba(5,20,39,.38) 100%),
+        linear-gradient(0deg,rgba(3,13,27,.78),rgba(3,13,27,.08) 55%),
+        url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=2200&q=85") center/cover no-repeat;
+    }
+    .topbar { width:min(1180px,calc(100% - 48px)); margin:0 auto; padding:30px 0; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,.22); }
+    .brand { display:flex; align-items:center; gap:13px; text-decoration:none; color:#fff; }
+    .mark { width:48px;height:48px;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:17px;letter-spacing:-1px; }
+    .brand-name { font-size:21px; font-weight:800; letter-spacing:2px; }
+    .brand-sub { display:block; margin-top:4px; color:rgba(255,255,255,.67); font-size:9px; letter-spacing:2.2px; font-weight:500; }
+    .top-note { color:rgba(255,255,255,.72); font-size:12px; letter-spacing:1.6px; }
+    main { width:min(1180px,calc(100% - 48px)); margin:auto; flex:1; display:flex; align-items:center; padding:90px 0 110px; }
+    .copy { max-width:720px; }
+    .eyebrow { color:var(--gold); font-size:13px; letter-spacing:4px; font-weight:700; margin-bottom:25px; }
+    h1 { margin:0; font-size:clamp(42px,6.6vw,78px); line-height:1.18; letter-spacing:-3px; font-weight:800; }
+    h1 span { color:var(--gold); }
+    .lead { margin:30px 0 0; color:rgba(255,255,255,.82); font-size:clamp(15px,1.8vw,19px); line-height:1.9; letter-spacing:-.3px; }
+    .rule { width:64px; height:2px; background:var(--gold); margin:34px 0 24px; }
+    .service { color:rgba(255,255,255,.78); font-size:13px; letter-spacing:1.5px; line-height:2; }
+    footer { width:min(1180px,calc(100% - 48px)); margin:0 auto; padding:23px 0 28px; border-top:1px solid rgba(255,255,255,.2); display:flex; justify-content:space-between; gap:16px; color:rgba(255,255,255,.55); font-size:11px; letter-spacing:.6px; }
+    @media(max-width:640px) {
+      .topbar,main,footer { width:calc(100% - 36px); }
+      .topbar { padding:22px 0; }
+      .top-note { display:none; }
+      main { padding:85px 0 100px; }
+      h1 { letter-spacing:-2px; }
+      footer { flex-direction:column; }
+    }
+  </style>
 </head>
 <body>
-<header>
-<div class="logo">SE<span>SPORTS</span></div>
-<nav>
-<a href="#about">회사소개</a>
-<a href="#business">사업분야</a>
-<a href="#technology">기술소개</a>
-<a href="#contact">문의하기</a>
-</nav>
-</header>
-<section class="hero">
-<small>STADIUM SEATING SPECIALIST</small>
-<h1>경기장의 가치를 높이는<br>관람석 전문기업 SE스포츠</h1>
-<p>경기장 관람석의 설계부터 제작, 설치까지<br>품질과 기술을 바탕으로 최적의 관람 환경을 만듭니다.</p>
-</section>
-<section class="section" id="about">
-<h2>ABOUT SE SPORTS</h2>
-<p>SE스포츠는 경기장 관람석 전문기업으로<br>안전하고 편안한 관람 환경을 위해 노력합니다.</p>
-</section>
-<section class="section" id="business">
-<h2>BUSINESS</h2>
-<div class="cards">
-<div class="card"><h3>관람석 제작</h3><p>경기장 환경에 적합한 관람석 제품 개발 및 제작</p></div>
-<div class="card"><h3>관람석 설치</h3><p>전문 시공 기술을 바탕으로 한 관람석 설치</p></div>
-<div class="card"><h3>교체 및 보수</h3><p>기존 경기장 관람석 교체와 유지보수</p></div>
-</div>
-</section>
-<section class="section" id="technology">
-<h2>OUR TECHNOLOGY</h2>
-<p>제품의 내구성, 안전성, 시공 품질을 중요하게 생각합니다.<br>경기장에 최적화된 관람석 솔루션을 제공합니다.</p>
-</section>
-<section class="section" id="contact">
-<h2>CONTACT</h2>
-<p>관람석 제작 및 설치 문의</p>
-<p>SE스포츠</p>
-</section>
-<footer>
-<strong>SE SPORTS</strong><br>
-경기장 관람석 전문기업<br>
-Copyright © SE SPORTS. All Rights Reserved.
-</footer>
+  <div class="hero">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SE스포츠">
+        <span class="mark">SE</span>
+        <span><span class="brand-name">SE SPORTS</span><span class="brand-sub">STADIUM SEATING SPECIALIST</span></span>
+      </a>
+      <div class="top-note">OFFICIAL WEBSITE · COMING SOON</div>
+    </header>
+    <main>
+      <section class="copy">
+        <div class="eyebrow">SE SPORTS</div>
+        <h1>더 나은 관람의 공간,<br><span>새로운 기준</span>을 만듭니다.</h1>
+        <p class="lead">SE스포츠 공식 홈페이지를 준비하고 있습니다.<br>경기장 관람석의 제작부터 설치까지, 더 편안하고 안전한 관람 환경을 위해 노력하겠습니다.</p>
+        <div class="rule"></div>
+        <div class="service">경기장 관람석 제작 · 납품 · 설치<br>STADIUM SEATING DESIGN &amp; INSTALLATION</div>
+      </section>
+    </main>
+    <footer>
+      <span>SE SPORTS</span>
+      <span>공식 홈페이지 준비 중입니다.</span>
+    </footer>
+  </div>
 </body>
 </html>
