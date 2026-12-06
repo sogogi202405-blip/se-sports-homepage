@@ -1,68 +1,1117 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="SE스포츠 - 경기장 관람석 제작 및 설치 전문기업. 공식 홈페이지 준비 중입니다.">
-  <title>SE스포츠 | 홈페이지 준비 중입니다</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SE SPORTS | SE스포츠 - 경기장 관람석 제작·납품·시공 전문기업</title>
+  <meta name="description" content="더 나은 관람의 공간, 새로운 기준을 만듭니다. SE스포츠는 경기장 및 체육시설 관람석 설계, 제작, 납품, 시공 전문 기업입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&family=Montserrat:ital,wght@0,700;0,800;1,800&display=swap" rel="stylesheet" />
   <style>
-    :root { --navy:#081b34; --blue:#153b63; --gold:#c9a86a; --white:#fff; }
-    * { box-sizing:border-box; }
-    html,body { margin:0; min-height:100%; font-family:"Pretendard","Noto Sans KR",Arial,sans-serif; color:var(--white); background:var(--navy); }
-    .hero {
-      min-height:100vh; position:relative; display:flex; flex-direction:column;
-      background:
-        linear-gradient(90deg,rgba(3,13,27,.86) 0%,rgba(5,20,39,.66) 48%,rgba(5,20,39,.38) 100%),
-        linear-gradient(0deg,rgba(3,13,27,.78),rgba(3,13,27,.08) 55%),
-        url("https://images.unsplash.com/photo-1508098682722-e99c43a406b2?auto=format&fit=crop&w=2200&q=85") center/cover no-repeat;
+    :root {
+      --navy-dark: #021d3f;
+      --navy-main: #062b5b;
+      --blue-brand: #0a4ea3;
+      --cyan-accent: #18b5ff;
+      --sky-light: #d7e8fb;
+      --text-dark: #111b2b;
+      --text-muted: #52627a;
+      --bg-soft: #f4f7fb;
+      --border-light: #e1e8f2;
     }
-    .topbar { width:min(1180px,calc(100% - 48px)); margin:0 auto; padding:30px 0; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid rgba(255,255,255,.22); }
-    .brand { display:flex; align-items:center; gap:13px; text-decoration:none; color:#fff; }
-    .mark { width:48px;height:48px;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-weight:800;font-size:17px;letter-spacing:-1px; }
-    .brand-name { font-size:21px; font-weight:800; letter-spacing:2px; }
-    .brand-sub { display:block; margin-top:4px; color:rgba(255,255,255,.67); font-size:9px; letter-spacing:2.2px; font-weight:500; }
-    .top-note { color:rgba(255,255,255,.72); font-size:12px; letter-spacing:1.6px; }
-    main { width:min(1180px,calc(100% - 48px)); margin:auto; flex:1; display:flex; align-items:center; padding:90px 0 110px; }
-    .copy { max-width:720px; }
-    .eyebrow { color:var(--gold); font-size:13px; letter-spacing:4px; font-weight:700; margin-bottom:25px; }
-    h1 { margin:0; font-size:clamp(42px,6.6vw,78px); line-height:1.18; letter-spacing:-3px; font-weight:800; }
-    h1 span { color:var(--gold); }
-    .lead { margin:30px 0 0; color:rgba(255,255,255,.82); font-size:clamp(15px,1.8vw,19px); line-height:1.9; letter-spacing:-.3px; }
-    .rule { width:64px; height:2px; background:var(--gold); margin:34px 0 24px; }
-    .service { color:rgba(255,255,255,.78); font-size:13px; letter-spacing:1.5px; line-height:2; }
-    footer { width:min(1180px,calc(100% - 48px)); margin:0 auto; padding:23px 0 28px; border-top:1px solid rgba(255,255,255,.2); display:flex; justify-content:space-between; gap:16px; color:rgba(255,255,255,.55); font-size:11px; letter-spacing:.6px; }
-    @media(max-width:640px) {
-      .topbar,main,footer { width:calc(100% - 36px); }
-      .topbar { padding:22px 0; }
-      .top-note { display:none; }
-      main { padding:85px 0 100px; }
-      h1 { letter-spacing:-2px; }
-      footer { flex-direction:column; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-dark);
+      background-color: #ffffff;
+      line-height: 1.6;
+      word-break: keep-all;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ================= HEADER (시안 상단 바 반영) ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: linear-gradient(90deg, #f5f9ff 0%, #dbeafc 45%, #b9d7f8 100%);
+      border-bottom: 1px solid rgba(2, 29, 63, 0.08);
+      box-shadow: 0 2px 12px rgba(2, 29, 63, 0.06);
+    }
+
+    .header-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      height: 78px;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-logo svg {
+      height: 40px;
+      width: auto;
+      display: block;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .main-nav a {
+      font-size: 16px;
+      font-weight: 700;
+      color: #0b2447;
+      padding: 8px 22px;
+      position: relative;
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 1px;
+      height: 14px;
+      background-color: rgba(11, 36, 71, 0.25);
+    }
+
+    .main-nav a:hover {
+      color: var(--blue-brand);
+    }
+
+    .btn-inquiry-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background-color: var(--navy-dark);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 24px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-inquiry-top:hover {
+      background-color: var(--blue-brand);
+      transform: translateY(-1px);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid rgba(2, 29, 63, 0.25);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 20px;
+      color: var(--navy-dark);
+      cursor: pointer;
+    }
+
+    /* ================= HERO SECTION (시안 메인 비주얼 반영) ================= */
+    .hero-wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hero-banner {
+      position: relative;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      background-color: #072244;
+      background-image:
+        linear-gradient(
+          95deg,
+          rgba(3, 22, 48, 0.78) 0%,
+          rgba(4, 29, 62, 0.48) 48%,
+          rgba(4, 29, 62, 0.14) 100%
+        ),
+        url('https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=1920');
+      background-size: cover;
+      background-position: center 55%;
+      color: #ffffff;
+    }
+
+    .hero-inner {
+      max-width: 1360px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 80px 48px;
+    }
+
+    .hero-content {
+      max-width: 680px;
+    }
+
+    .hero-title {
+      font-size: clamp(32px, 4.4vw, 56px);
+      font-weight: 800;
+      line-height: 1.24;
+      letter-spacing: -0.02em;
+      text-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-title .accent {
+      color: var(--cyan-accent);
+    }
+
+    .hero-divider {
+      width: 100%;
+      max-width: 520px;
+      height: 2px;
+      background: linear-gradient(90deg, #27b9ff 0%, rgba(39, 185, 255, 0.15) 100%);
+      margin: 22px 0 18px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(17px, 1.8vw, 22px);
+      font-weight: 600;
+      color: #f0f6ff;
+      margin-bottom: 34px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-hero-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 32px;
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      border-radius: 999px;
+      background: rgba(2, 29, 63, 0.42);
+      backdrop-filter: blur(4px);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      transition: all 0.25s ease;
+    }
+
+    .btn-hero-outline:hover {
+      background: #ffffff;
+      color: var(--navy-dark);
+      border-color: #ffffff;
+    }
+
+    /* ================= HERO BOTTOM FEATURE BAR (시안 하단 네이비 바) ================= */
+    .hero-feature-bar {
+      background-color: var(--navy-dark);
+      color: #ffffff;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .feature-bar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 26px 32px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      align-items: center;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      padding: 6px 18px;
+      position: relative;
+    }
+
+    .feature-item:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 15%;
+      height: 70%;
+      width: 1px;
+      background-color: rgba(255, 255, 255, 0.22);
+    }
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      color: #dcebff;
+    }
+
+    .feature-text h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 2px;
+    }
+
+    .feature-text p {
+      font-size: 13px;
+      color: #a9c2e3;
+    }
+
+    .feature-brand-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6px 18px;
+    }
+
+    .feature-brand-title {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .feature-brand-title span {
+      font-family: 'Montserrat', sans-serif;
+      font-style: italic;
+      color: var(--cyan-accent);
+      margin-right: 4px;
+    }
+
+    .feature-brand-sub {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      color: #b7d2f4;
+      letter-spacing: 0.03em;
+    }
+
+    /* ================= COMMON SECTIONS ================= */
+    section.content-section {
+      padding: 88px 32px;
+    }
+
+    section.content-section.bg-soft {
+      background-color: var(--bg-soft);
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 52px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: var(--blue-brand);
+      background: #e6f0fc;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 3vw, 36px);
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    /* ================= ABOUT SECTION ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .about-card-main {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 10px 30px rgba(2, 29, 63, 0.05);
+    }
+
+    .about-card-main h3 {
+      font-size: 23px;
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+
+    .about-card-main p {
+      color: var(--text-muted);
+      font-size: 15.5px;
+      margin-bottom: 16px;
+    }
+
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .stat-box {
+      background: var(--navy-dark);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .stat-box.light {
+      background: #ffffff;
+      color: var(--navy-dark);
+      border: 1px solid var(--border-light);
+    }
+
+    .stat-label {
+      font-size: 14px;
+      font-weight: 600;
+      opacity: 0.82;
+      margin-bottom: 10px;
+    }
+
+    .stat-value {
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--cyan-accent);
+    }
+
+    .stat-box.light .stat-value {
+      color: var(--blue-brand);
+    }
+
+    /* ================= PRODUCTS SECTION ================= */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .product-card {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 14px 32px rgba(2, 29, 63, 0.1);
+    }
+
+    .product-thumb {
+      height: 190px;
+      background: linear-gradient(135deg, #062b5b 0%, #0e5bb5 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .product-thumb span {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #93d5ff;
+      margin-bottom: 6px;
+    }
+
+    .product-thumb strong {
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .product-body {
+      padding: 26px;
+    }
+
+    .product-body h4 {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin-bottom: 10px;
+    }
+
+    .product-body p {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .product-specs {
+      list-style: none;
+      border-top: 1px solid var(--border-light);
+      padding-top: 14px;
+      font-size: 13.5px;
+      color: var(--text-dark);
+    }
+
+    .product-specs li {
+      padding: 4px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .product-specs li::before {
+      content: "▪";
+      color: var(--blue-brand);
+      font-weight: 800;
+    }
+
+    /* ================= PROCESS & CASES ================= */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .process-step {
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 28px 22px;
+    }
+
+    .step-num {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
+      background: var(--blue-brand);
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .process-step h4 {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin-bottom: 8px;
+    }
+
+    .process-step p {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    /* ================= INQUIRY & NOTICE ================= */
+    .inquiry-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 36px;
+      background: #ffffff;
+      border: 1px solid var(--border-light);
+      border-radius: 18px;
+      padding: 40px;
+      box-shadow: 0 12px 34px rgba(2, 29, 63, 0.06);
+    }
+
+    .inquiry-info h3 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy-dark);
+      margin-bottom: 14px;
+    }
+
+    .inquiry-info p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      font-size: 15px;
+    }
+
+    .contact-list li strong {
+      display: inline-block;
+      width: 90px;
+      color: var(--navy-dark);
+    }
+
+    .inquiry-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--navy-dark);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd7e8;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 14.5px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue-brand);
+    }
+
+    .btn-submit {
+      grid-column: 1 / -1;
+      background-color: var(--navy-dark);
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 15px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+
+    .btn-submit:hover {
+      background-color: var(--blue-brand);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      background-color: var(--navy-dark);
+      color: #b7cae4;
+      padding: 46px 32px;
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-brand {
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .footer-copy {
+      font-size: 13px;
+      color: #88a2c4;
+      margin-top: 8px;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 1024px) {
+      .main-nav a {
+        padding: 8px 14px;
+        font-size: 15px;
+      }
+      .feature-bar-inner {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+      .feature-item:nth-child(2)::after {
+        display: none;
+      }
+      .about-grid,
+      .inquiry-wrap {
+        grid-template-columns: 1fr;
+      }
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .header-inner {
+        padding: 0 20px;
+        height: 68px;
+      }
+      .main-nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: #f5f9ff;
+        flex-direction: column;
+        padding: 16px 20px;
+        border-bottom: 1px solid var(--border-light);
+        box-shadow: 0 10px 20px rgba(2, 29, 63, 0.1);
+      }
+      .main-nav.open {
+        display: flex;
+      }
+      .main-nav a {
+        width: 100%;
+        padding: 12px 8px;
+      }
+      .main-nav a::after {
+        display: none !important;
+      }
+      .btn-inquiry-top {
+        display: none;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .hero-banner {
+        min-height: 500px;
+      }
+      .hero-inner {
+        padding: 56px 24px;
+      }
+      .feature-bar-inner,
+      .product-grid,
+      .process-grid,
+      .inquiry-form {
+        grid-template-columns: 1fr;
+      }
+      .feature-item::after {
+        display: none !important;
+      }
+      .feature-item {
+        justify-content: flex-start;
+      }
+      .inquiry-wrap {
+        padding: 26px 20px;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="hero">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="SE스포츠">
-        <span class="mark">SE</span>
-        <span><span class="brand-name">SE SPORTS</span><span class="brand-sub">STADIUM SEATING SPECIALIST</span></span>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo" aria-label="SE SPORTS 홈으로 이동">
+        <svg viewBox="0 0 260 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- 상단 아치형 궤적 -->
+          <path d="M26 19C62 4 128 3 176 16C132 10 68 12 26 19Z" fill="#0A4EA3"/>
+          <!-- SE 볼드 이탤릭 워드마크 -->
+          <text x="14" y="51" fill="#0A4EA3" font-family="Montserrat, sans-serif" font-weight="800" font-style="italic" font-size="37" letter-spacing="-1">SE</text>
+          <!-- SPORTS 워드마크 -->
+          <text x="74" y="51" fill="#0D1E36" font-family="Montserrat, sans-serif" font-weight="800" font-style="italic" font-size="29" letter-spacing="0.5">SPORTS</text>
+        </svg>
       </a>
-      <div class="top-note">OFFICIAL WEBSITE · COMING SOON</div>
-    </header>
-    <main>
-      <section class="copy">
-        <div class="eyebrow">SE SPORTS</div>
-        <h1>더 나은 관람의 공간,<br><span>새로운 기준</span>을 만듭니다.</h1>
-        <p class="lead">SE스포츠 공식 홈페이지를 준비하고 있습니다.<br>경기장 관람석의 제작부터 설치까지, 더 편안하고 안전한 관람 환경을 위해 노력하겠습니다.</p>
-        <div class="rule"></div>
-        <div class="service">경기장 관람석 제작 · 납품 · 설치<br>STADIUM SEATING DESIGN &amp; INSTALLATION</div>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#about">회사소개</a>
+        <a href="#products">제품안내</a>
+        <a href="#cases">시공사례</a>
+        <a href="#business">사업안내</a>
+        <a href="#support">고객센터</a>
+      </nav>
+
+      <a href="#inquiry" class="btn-inquiry-top">문의하기 &rsaquo;</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="메뉴 열기">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ================= HERO & BOTTOM FEATURE BAR ================= -->
+  <main id="top">
+    <div class="hero-wrapper">
+      <section class="hero-banner">
+        <div class="hero-inner">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              더 나은 관람의 공간,<br />
+              <span class="accent">새로운 기준</span>을 만듭니다.
+            </h1>
+            <div class="hero-divider"></div>
+            <p class="hero-subtitle">SE스포츠가 경기장의 가치를 높입니다.</p>
+            <div class="hero-actions">
+              <a href="#about" class="btn-hero-outline">회사소개 보기 &rsaquo;</a>
+            </div>
+          </div>
+        </div>
       </section>
-    </main>
-    <footer>
-      <span>SE SPORTS</span>
-      <span>공식 홈페이지 준비 중입니다.</span>
-    </footer>
-  </div>
+
+      <!-- 시안 하단 다크 네이비 핵심 역량 바 -->
+      <div class="hero-feature-bar">
+        <div class="feature-bar-inner">
+          <!-- 항목 1: 관람석 제작 -->
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2">
+              <ellipse cx="24" cy="17" rx="18" ry="7"/>
+              <path d="M6 17v13c0 3.9 8.1 7 18 7s18-3.1 18-7V17"/>
+              <path d="M6 23.5c0 3.9 8.1 7 18 7s18-3.1 18-7"/>
+              <path d="M14 23v12M24 24v13M34 23v12"/>
+            </svg>
+            <div class="feature-text">
+              <h3>관람석 제작</h3>
+              <p>최고의 품질과 디자인</p>
+            </div>
+          </div>
+
+          <!-- 항목 2: 시공 및 설치 -->
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M30.5 9.5a8.5 8.5 0 0 0-10.6 10.6L9.5 30.5a3.5 3.5 0 0 0 5 5l10.4-10.4a8.5 8.5 0 0 0 10.6-10.6l-4.5 4.5-3.5-1-1-3.5 4-5Z"/>
+            </svg>
+            <div class="feature-text">
+              <h3>시공 및 설치</h3>
+              <p>정확하고 안전하게</p>
+            </div>
+          </div>
+
+          <!-- 항목 3: 고객과 함께 -->
+          <div class="feature-item">
+            <svg class="feature-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 25l6 6a3 3 0 0 0 4.2 0l8.8-8.8a3 3 0 0 0 0-4.2l-3.5-3.5a3 3 0 0 0-4.2 0L24 17.8l-3.3-3.3a3 3 0 0 0-4.2 0L13 18a3 3 0 0 0 0 4.2L16 25Z"/>
+              <path d="M8 21l5-5M40 21l-5-5M15 31l3 3M21 34l2 2"/>
+            </svg>
+            <div class="feature-text">
+              <h3>고객과 함께</h3>
+              <p>더 나은 미래를 만듭니다</p>
+            </div>
+          </div>
+
+          <!-- 항목 4: 우측 SE스포츠 브랜드 -->
+          <div class="feature-brand-box">
+            <div class="feature-brand-title"><span>SE</span>스포츠</div>
+            <div class="feature-brand-sub">Stadium Seating Specialist</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= 1. 회사소개 ================= -->
+    <section id="about" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">ABOUT SE SPORTS</span>
+          <h2 class="section-title">경기장 관람석 전문 기업, SE스포츠</h2>
+          <p class="section-desc">
+            설계부터 금형·사출 제조, 현장 맞춤 시공 및 사후 유지보수까지 원스톱 솔루션을 제공합니다.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card-main">
+            <h3>관람객의 안전과 편안함, 시설의 품격을 동시에 완성합니다.</h3>
+            <p>
+              <strong>SE스포츠(SE SPORTS)</strong>는 종합운동장, 축구·야구 경기장, 실내체육관, 학교 강당 및 다목적 문화체육시설에 최적화된 관람석 시스템을 전문적으로 제작·납품·시공하는 기업입니다.
+            </p>
+            <p>
+              인체공학적 좌판 설계와 내후성·난연성을 갖춘 고강도 소재, 현장 단차와 구조에 맞춘 정밀 브래킷 시공 기술로 오래도록 변함없는 관람 환경을 구현합니다.
+            </p>
+          </div>
+
+          <div class="about-stats">
+            <div class="stat-box">
+              <span class="stat-label">핵심 전문 분야</span>
+              <span class="stat-value">관람석 제작·시공</span>
+            </div>
+            <div class="stat-box light">
+              <span class="stat-label">품질·안전 기준</span>
+              <span class="stat-value">KS · 공공조달 규격</span>
+            </div>
+            <div class="stat-box light">
+              <span class="stat-label">맞춤형 대응</span>
+              <span class="stat-value">도면·구조 최적화</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-label">통합 서비스</span>
+              <span class="stat-value">설계 · 납품 · A/S</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. 제품안내 ================= -->
+    <section id="products" class="content-section bg-soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">PRODUCTS</span>
+          <h2 class="section-title">주요 관람석 제품 라인업</h2>
+          <p class="section-desc">
+            실내외 경기장 환경과 객석 등급에 맞춰 선택할 수 있는 표준 및 맞춤형 관람석 시스템을 공급합니다.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-thumb">
+              <span>FIXED STADIUM SEAT</span>
+              <strong>고정식 일체형 관람석</strong>
+            </div>
+            <div class="product-body">
+              <h4>고정식 관람석 (블로우 · 사출형)</h4>
+              <p>대규모 야외 경기장 및 스탠드에 적합한 고내구성 고정형 관람석입니다.</p>
+              <ul class="product-specs">
+                <li>UV 차단 및 내후성 강화 고밀도 수지 적용</li>
+                <li>배수 홀 설계로 우천 후 빠른 건조</li>
+                <li>바닥 고정형 / 입면(벽부) 고정형 브래킷 지원</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-thumb">
+              <span>TIP-UP FOLDING SEAT</span>
+              <strong>자동 접이식 관람석</strong>
+            </div>
+            <div class="product-body">
+              <h4>접이식(팁업) 관람석 시스템</h4>
+              <p>통로 확보와 이동 편의성이 뛰어난 실내체육관·아레나·구장용 관람석입니다.</p>
+              <ul class="product-specs">
+                <li>저소음·고내구 스프링 및 무게중심 자동 복귀</li>
+                <li>팔걸이 일체형 및 컵홀더 옵션 구성 가능</li>
+                <li>콤팩트한 폴딩 폭으로 대피 통로 안전 확보</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-thumb">
+              <span>VIP &amp; MEDIA SEATING</span>
+              <strong>VIP · 본부석 관람석</strong>
+            </div>
+            <div class="product-body">
+              <h4>쿠션형 VIP · 감독관석</h4>
+              <p>본부석, VIP존, 선수 대기석 등에 품격과 착좌감을 더하는 프리미엄 라인입니다.</p>
+              <ul class="product-specs">
+                <li>난연 인조가죽 및 고밀도 성형 스펀지 적용</li>
+                <li>구단·기관 로고 자수 및 전용 컬러 커스텀</li>
+                <li>인체공학적 등받이 각도 및 테이블 연동 옵션</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. 시공사례 & 4. 사업안내 ================= -->
+    <section id="cases" class="content-section">
+      <div class="container" id="business">
+        <div class="section-header">
+          <span class="section-kicker">PROCESS &amp; SOLUTIONS</span>
+          <h2 class="section-title">체계적인 제작 · 납품 · 시공 프로세스</h2>
+          <p class="section-desc">
+            현장 실측부터 구조 검토, 정밀 제작, 안전 시공까지 전 과정을 책임 관리합니다.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step">
+            <span class="step-num">STEP 01</span>
+            <h4>현장 실측 및 도면 설계</h4>
+            <p>스탠드 단차, 보행 동선, 수용 인원을 정밀 분석하여 최적의 좌석 배치도를 제안합니다.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 02</span>
+            <h4>자재 선정 및 정밀 제조</h4>
+            <p>공공기관 및 경기장 안전 기준에 부합하는 규격 자재와 컬러로 제품을 생산합니다.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 03</span>
+            <h4>전문 인력 책임 시공</h4>
+            <p>숙련된 시공팀이 앵커 고정, 수평 정렬, 하중 테스트를 거쳐 안전하게 설치합니다.</p>
+          </div>
+          <div class="process-step">
+            <span class="step-num">STEP 04</span>
+            <h4>준공 검수 및 사후 관리</h4>
+            <p>설치 완료 후 전수 점검을 진행하며, 신속한 유지보수 및 부품 교체를 지원합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. 고객센터 / 문의하기 ================= -->
+    <section id="support" class="content-section bg-soft">
+      <div class="container" id="inquiry">
+        <div class="section-header">
+          <span class="section-kicker">CONTACT US</span>
+          <h2 class="section-title">관람석 제작 · 납품 · 시공 문의</h2>
+          <p class="section-desc">
+            신규 경기장 조성, 노후 관람석 교체, 관급·민간 납품 견적 문의를 남겨주시면 신속히 안내해 드립니다.
+          </p>
+        </div>
+
+        <div class="inquiry-wrap">
+          <div class="inquiry-info">
+            <h3>SE스포츠 고객지원센터</h3>
+            <p>
+              현재 홈페이지 리뉴얼 및 포트폴리오 업데이트가 진행 중입니다. 제품 사양서, CAD 도면, 납품 실적 자료가 필요하시면 언제든 문의해 주세요.
+            </p>
+            <ul class="contact-list">
+              <li><strong>회사명</strong> 주식회사 에스이스포츠 (SE SPORTS)</li>
+              <li><strong>주요업무</strong> 경기장 관람석 제조 · 납품 · 전문 시공</li>
+              <li><strong>운영시간</strong> 평일 09:00 ~ 18:00 (주말·공휴일 휴무)</li>
+              <li><strong>이메일</strong> contact@sesports.co.kr</li>
+            </ul>
+          </div>
+
+          <form class="inquiry-form" id="inquiryForm">
+            <div class="form-group">
+              <label for="orgName">기관 / 회사명 *</label>
+              <input type="text" id="orgName" name="orgName" placeholder="예: OO시 체육시설관리공단" required />
+            </div>
+            <div class="form-group">
+              <label for="managerName">담당자 성함 *</label>
+              <input type="text" id="managerName" name="managerName" placeholder="성함을 입력해 주세요" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">연락처 *</label>
+              <input type="tel" id="phone" name="phone" placeholder="010-0000-0000" required />
+            </div>
+            <div class="form-group">
+              <label for="inquiryType">문의 구분</label>
+              <select id="inquiryType" name="inquiryType">
+                <option value="견적 및 납품 문의">견적 및 납품 문의</option>
+                <option value="노후 관람석 교체 시공">노후 관람석 교체 시공</option>
+                <option value="도면 및 제품 규격서 요청">도면 및 제품 규격서 요청</option>
+                <option value="기타 문의">기타 문의</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label for="message">문의 내용 *</label>
+              <textarea id="message" name="message" rows="4" placeholder="예상 좌석 수량, 설치 장소(실내/실외), 희망 일정 등을 남겨주시면 정확한 상담이 가능합니다." required></textarea>
+            </div>
+            <button type="submit" class="btn-submit">견적 및 상담 문의 접수하기</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">SE SPORTS | SE스포츠</div>
+        <div>경기장 및 체육시설 관람석 제작 · 납품 · 시공 전문기업</div>
+        <div class="footer-copy">&copy; 2026 SE SPORTS. All Rights Reserved.</div>
+      </div>
+      <div>
+        <a href="#top" style="color:#ffffff; font-weight:700;">맨 위로 &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 모바일 메뉴 토글
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mainNav = document.getElementById('mainNav');
+
+    mobileBtn.addEventListener('click', () => {
+      mainNav.classList.toggle('open');
+    });
+
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+      });
+    });
+
+    // 문의 폼 접수 안내 (정적 페이지용 메일 클라이언트 연동)
+    document.getElementById('inquiryForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const org = document.getElementById('orgName').value.trim();
+      const name = document.getElementById('managerName').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const type = document.getElementById('inquiryType').value;
+      const msg = document.getElementById('message').value.trim();
+
+      const subject = encodeURIComponent(`[SE스포츠 홈페이지 문의] ${type} - ${org} (${name})`);
+      const body = encodeURIComponent(
+        `기관/회사명: ${org}
+담당자: ${name}
+연락처: ${phone}
+문의구분: ${type}
+
+문의내용:
+${msg}`
+      );
+
+      alert('작성하신 문의 내용을 메일 프로그램으로 연결합니다.
+이메일 주소를 실제 수신 메일로 변경해 사용하실 수 있습니다.');
+      window.location.href = `mailto:contact@sesports.co.kr?subject=${subject}&body=${body}`;
+    });
+  </script>
 </body>
 </html>
